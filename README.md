@@ -1,5 +1,9 @@
 
-![](./profile-3d-contrib/profile-night-view.svg)
+<p align="center">
+  <a href="https://github.com/yoonheon051/github_blackhole">
+    <img src="https://raw.githubusercontent.com/yoonheon051/github_blackhole/output/blackhole.gif" width="100%" alt="github blackhole: 최근 언어 색, 최근 7일 contribution 크기"/>
+  </a>
+</p>
 
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/lines/{yoonheon051}?pet-id=834263542843548535&contribution-view=false" width="1000" height="150"/>
