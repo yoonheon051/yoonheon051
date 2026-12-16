@@ -5,6 +5,10 @@
   </a>
 </p>
 
-<a href="https://github.com/devxb/gitanimals">
-  <img src="https://render.gitanimals.org/lines/{yoonheon051}?pet-id=834263542843548535&contribution-view=false" width="1000" height="150"/>
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yoonheon051&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/yoonheon051"
+  width="600"
+  height="300"
+/>
 </a>
